@@ -2,29 +2,29 @@
  "accuracy_all": {
   "mae": {
    "eb": 5.169,
-   "ensemble": 5.022,
-   "ewma": 5.169,
-   "lgbm": 5.091,
+   "ensemble": 5.023,
+   "ewma": 5.168,
+   "lgbm": 5.089,
    "naive": 5.32,
-   "ridge": 5.07,
-   "xgb": 5.048
+   "ridge": 5.069,
+   "xgb": 5.046
   },
   "rmse": {
    "eb": 6.871,
    "ensemble": 6.689,
    "ewma": 6.939,
-   "lgbm": 6.764,
-   "naive": 7.223,
-   "ridge": 6.725,
-   "xgb": 6.79
+   "lgbm": 6.763,
+   "naive": 7.222,
+   "ridge": 6.724,
+   "xgb": 6.791
   },
   "r2": {
    "eb": 0.318,
    "ensemble": 0.353,
    "ewma": 0.304,
-   "lgbm": 0.338,
+   "lgbm": 0.339,
    "naive": 0.246,
-   "ridge": 0.346,
+   "ridge": 0.347,
    "xgb": 0.333
   },
   "spearman": {
@@ -34,14 +34,14 @@
    "lgbm": 0.512,
    "naive": 0.47,
    "ridge": 0.519,
-   "xgb": 0.513
+   "xgb": 0.514
   },
   "topk_hit": {
-   "eb": 0.525,
-   "ensemble": 0.539,
-   "ewma": 0.523,
-   "lgbm": 0.529,
-   "naive": 0.512,
+   "eb": 0.524,
+   "ensemble": 0.54,
+   "ewma": 0.522,
+   "lgbm": 0.53,
+   "naive": 0.511,
    "ridge": 0.54,
    "xgb": 0.532
   }
@@ -49,27 +49,27 @@
  "accuracy_hist": {
   "mae": {
    "eb": 5.215,
-   "ensemble": 5.07,
+   "ensemble": 5.072,
    "ewma": 5.224,
-   "lgbm": 5.136,
+   "lgbm": 5.135,
    "naive": 5.375,
    "ridge": 5.12,
-   "xgb": 5.096
+   "xgb": 5.095
   },
   "rmse": {
    "eb": 6.927,
    "ensemble": 6.746,
    "ewma": 6.999,
-   "lgbm": 6.822,
+   "lgbm": 6.82,
    "naive": 7.274,
    "ridge": 6.781,
-   "xgb": 6.848
+   "xgb": 6.849
   },
   "r2": {
    "eb": 0.308,
    "ensemble": 0.344,
    "ewma": 0.294,
-   "lgbm": 0.329,
+   "lgbm": 0.33,
    "naive": 0.237,
    "ridge": 0.337,
    "xgb": 0.324
@@ -78,16 +78,16 @@
    "eb": 0.479,
    "ensemble": 0.515,
    "ewma": 0.481,
-   "lgbm": 0.503,
+   "lgbm": 0.504,
    "naive": 0.462,
    "ridge": 0.511,
    "xgb": 0.505
   },
   "topk_hit": {
    "eb": 0.523,
-   "ensemble": 0.537,
+   "ensemble": 0.538,
    "ewma": 0.522,
-   "lgbm": 0.527,
+   "lgbm": 0.528,
    "naive": 0.511,
    "ridge": 0.538,
    "xgb": 0.53
@@ -95,421 +95,421 @@
  },
  "draft_all": {
   "points": {
-   "eb": 103.621,
-   "ensemble": 114.215,
-   "ewma": 102.114,
-   "lgbm": 111.114,
-   "naive": 94.45,
-   "oracle": 212.864,
-   "ridge": 110.775,
-   "xgb": 109.802
+   "eb": 103.574,
+   "ensemble": 113.284,
+   "ewma": 102.076,
+   "lgbm": 110.976,
+   "naive": 94.486,
+   "oracle": 212.753,
+   "ridge": 110.828,
+   "xgb": 110.21
   },
   "margin": {
-   "eb": 9.8,
-   "ensemble": 20.972,
-   "ewma": 7.978,
-   "lgbm": 17.462,
+   "eb": 9.712,
+   "ensemble": 19.906,
+   "ewma": 7.9,
+   "lgbm": 17.186,
    "naive": -0.0,
-   "oracle": 122.794,
-   "ridge": 17.185,
-   "xgb": 16.079
+   "oracle": 122.64,
+   "ridge": 17.207,
+   "xgb": 16.421
   },
   "win_rate": {
-   "eb": 0.616,
-   "ensemble": 0.739,
+   "eb": 0.615,
+   "ensemble": 0.729,
    "ewma": 0.594,
-   "lgbm": 0.697,
+   "lgbm": 0.701,
    "naive": 0.5,
    "oracle": 1.0,
-   "ridge": 0.7,
-   "xgb": 0.679
+   "ridge": 0.701,
+   "xgb": 0.683
   }
  },
  "draft_hist": {
   "points": {
    "eb": 103.682,
-   "ensemble": 113.977,
+   "ensemble": 112.831,
    "ewma": 101.718,
-   "lgbm": 111.209,
+   "lgbm": 110.791,
    "naive": 94.363,
    "oracle": 213.353,
    "ridge": 110.546,
-   "xgb": 109.62
+   "xgb": 109.966
   },
   "margin": {
    "eb": 9.949,
-   "ensemble": 20.804,
+   "ensemble": 19.545,
    "ewma": 7.621,
-   "lgbm": 17.655,
+   "lgbm": 17.11,
    "naive": -0.0,
    "oracle": 123.332,
    "ridge": 17.021,
-   "xgb": 15.975
+   "xgb": 16.286
   },
   "win_rate": {
    "eb": 0.618,
-   "ensemble": 0.737,
+   "ensemble": 0.724,
    "ewma": 0.589,
    "lgbm": 0.698,
    "naive": 0.5,
    "oracle": 1.0,
    "ridge": 0.697,
-   "xgb": 0.676
+   "xgb": 0.68
   }
  },
  "draft_current": {
   "points": {
-   "eb": 102.711,
-   "ensemble": 117.732,
-   "ewma": 107.971,
-   "lgbm": 109.698,
-   "naive": 95.725,
-   "oracle": 205.635,
-   "ridge": 114.159,
-   "xgb": 112.499
+   "eb": 102.081,
+   "ensemble": 119.492,
+   "ewma": 106.989,
+   "lgbm": 113.512,
+   "naive": 96.163,
+   "oracle": 204.511,
+   "ridge": 114.69,
+   "xgb": 113.563
   },
   "margin": {
-   "eb": 7.589,
-   "ensemble": 23.451,
-   "ewma": 13.243,
-   "lgbm": 14.624,
+   "eb": 6.462,
+   "ensemble": 24.859,
+   "ewma": 11.729,
+   "lgbm": 18.221,
    "naive": 0.0,
-   "oracle": 114.845,
-   "ridge": 19.604,
-   "xgb": 17.626
+   "oracle": 113.141,
+   "ridge": 19.746,
+   "xgb": 18.269
   },
   "win_rate": {
-   "eb": 0.575,
-   "ensemble": 0.78,
-   "ewma": 0.671,
-   "lgbm": 0.672,
+   "eb": 0.565,
+   "ensemble": 0.795,
+   "ewma": 0.656,
+   "lgbm": 0.737,
    "naive": 0.5,
    "oracle": 1.0,
-   "ridge": 0.748,
-   "xgb": 0.719
+   "ridge": 0.753,
+   "xgb": 0.734
   }
  },
  "draft_hist_by_teams": {
   "8": {
    "points": {
     "eb": 108.861,
-    "ensemble": 118.105,
+    "ensemble": 117.45,
     "ewma": 107.288,
-    "lgbm": 116.726,
+    "lgbm": 114.602,
     "naive": 101.743,
     "oracle": 219.963,
     "ridge": 115.82,
-    "xgb": 117.427
+    "xgb": 116.194
    },
    "margin": {
     "eb": 7.959,
-    "ensemble": 17.688,
+    "ensemble": 17.09,
     "ewma": 5.917,
-    "lgbm": 16.139,
+    "lgbm": 13.509,
     "naive": -0.0,
     "oracle": 123.565,
     "ridge": 15.369,
-    "xgb": 16.9
+    "xgb": 15.515
    },
    "win_rate": {
     "eb": 0.593,
-    "ensemble": 0.697,
+    "ensemble": 0.692,
     "ewma": 0.561,
-    "lgbm": 0.677,
+    "lgbm": 0.658,
     "naive": 0.5,
     "oracle": 1.0,
     "ridge": 0.677,
-    "xgb": 0.679
+    "xgb": 0.673
    }
   },
   "10": {
    "points": {
     "eb": 105.415,
-    "ensemble": 116.615,
+    "ensemble": 115.741,
     "ewma": 105.656,
-    "lgbm": 113.407,
+    "lgbm": 113.681,
     "naive": 97.832,
     "oracle": 216.647,
     "ridge": 113.748,
-    "xgb": 113.738
+    "xgb": 112.806
    },
    "margin": {
     "eb": 8.193,
-    "ensemble": 20.047,
+    "ensemble": 19.107,
     "ewma": 8.27,
-    "lgbm": 16.566,
+    "lgbm": 16.618,
     "naive": -0.0,
     "oracle": 123.505,
     "ridge": 16.93,
-    "xgb": 16.841
+    "xgb": 15.785
    },
    "win_rate": {
     "eb": 0.594,
-    "ensemble": 0.721,
+    "ensemble": 0.713,
     "ewma": 0.591,
-    "lgbm": 0.688,
+    "lgbm": 0.685,
     "naive": 0.5,
     "oracle": 1.0,
     "ridge": 0.694,
-    "xgb": 0.673
+    "xgb": 0.676
    }
   },
   "12": {
    "points": {
     "eb": 103.682,
-    "ensemble": 113.977,
+    "ensemble": 112.831,
     "ewma": 101.718,
-    "lgbm": 111.209,
+    "lgbm": 110.791,
     "naive": 94.363,
     "oracle": 213.353,
     "ridge": 110.546,
-    "xgb": 109.62
+    "xgb": 109.966
    },
    "margin": {
     "eb": 9.949,
-    "ensemble": 20.804,
+    "ensemble": 19.545,
     "ewma": 7.621,
-    "lgbm": 17.655,
+    "lgbm": 17.11,
     "naive": -0.0,
     "oracle": 123.332,
     "ridge": 17.021,
-    "xgb": 15.975
+    "xgb": 16.286
    },
    "win_rate": {
     "eb": 0.618,
-    "ensemble": 0.737,
+    "ensemble": 0.724,
     "ewma": 0.589,
     "lgbm": 0.698,
     "naive": 0.5,
     "oracle": 1.0,
     "ridge": 0.697,
-    "xgb": 0.676
+    "xgb": 0.68
    }
   },
   "14": {
    "points": {
     "eb": 101.301,
-    "ensemble": 109.736,
+    "ensemble": 110.525,
     "ewma": 99.853,
-    "lgbm": 107.77,
+    "lgbm": 108.674,
     "naive": 91.234,
     "oracle": 210.171,
-    "ridge": 109.108,
-    "xgb": 107.764
+    "ridge": 109.094,
+    "xgb": 108.103
    },
    "margin": {
     "eb": 10.637,
-    "ensemble": 19.487,
+    "ensemble": 20.311,
     "ewma": 8.969,
-    "lgbm": 17.278,
+    "lgbm": 18.17,
     "naive": 0.0,
     "oracle": 123.23,
-    "ridge": 18.823,
-    "xgb": 17.287
+    "ridge": 18.809,
+    "xgb": 17.648
    },
    "win_rate": {
     "eb": 0.621,
-    "ensemble": 0.725,
+    "ensemble": 0.734,
     "ewma": 0.595,
-    "lgbm": 0.7,
+    "lgbm": 0.71,
     "naive": 0.5,
     "oracle": 1.0,
     "ridge": 0.718,
-    "xgb": 0.69
+    "xgb": 0.701
    }
   },
   "16": {
    "points": {
     "eb": 98.756,
-    "ensemble": 107.382,
+    "ensemble": 107.768,
     "ewma": 96.372,
-    "lgbm": 105.081,
+    "lgbm": 106.473,
     "naive": 88.212,
     "oracle": 207.485,
-    "ridge": 106.86,
-    "xgb": 105.699
+    "ridge": 106.827,
+    "xgb": 104.645
    },
    "margin": {
     "eb": 11.071,
-    "ensemble": 20.074,
+    "ensemble": 20.464,
     "ewma": 8.443,
-    "lgbm": 17.547,
+    "lgbm": 18.987,
     "naive": 0.0,
     "oracle": 123.154,
-    "ridge": 19.484,
-    "xgb": 18.166
+    "ridge": 19.451,
+    "xgb": 17.075
    },
    "win_rate": {
     "eb": 0.628,
-    "ensemble": 0.725,
+    "ensemble": 0.734,
     "ewma": 0.6,
-    "lgbm": 0.699,
+    "lgbm": 0.716,
     "naive": 0.5,
     "oracle": 1.0,
     "ridge": 0.72,
-    "xgb": 0.704
+    "xgb": 0.695
    }
   }
  },
  "draft_current_by_teams": {
   "8": {
    "points": {
-    "eb": 112.888,
-    "ensemble": 121.636,
-    "ewma": 121.026,
-    "lgbm": 122.084,
-    "naive": 105.614,
-    "oracle": 213.565,
-    "ridge": 116.683,
-    "xgb": 120.579
+    "eb": 113.115,
+    "ensemble": 123.739,
+    "ewma": 119.264,
+    "lgbm": 124.406,
+    "naive": 106.123,
+    "oracle": 212.293,
+    "ridge": 117.368,
+    "xgb": 122.914
    },
    "margin": {
-    "eb": 8.387,
-    "ensemble": 17.436,
-    "ewma": 17.165,
-    "lgbm": 17.581,
+    "eb": 8.06,
+    "ensemble": 19.158,
+    "ewma": 14.67,
+    "lgbm": 19.247,
     "naive": 0.0,
-    "oracle": 113.672,
-    "ridge": 12.139,
-    "xgb": 16.145
+    "oracle": 111.841,
+    "ridge": 12.303,
+    "xgb": 17.616
    },
    "win_rate": {
-    "eb": 0.589,
-    "ensemble": 0.718,
-    "ewma": 0.716,
-    "lgbm": 0.727,
+    "eb": 0.584,
+    "ensemble": 0.758,
+    "ewma": 0.69,
+    "lgbm": 0.707,
     "naive": 0.5,
     "oracle": 1.0,
-    "ridge": 0.661,
-    "xgb": 0.705
+    "ridge": 0.659,
+    "xgb": 0.721
    }
   },
   "10": {
    "points": {
-    "eb": 104.378,
-    "ensemble": 120.394,
-    "ewma": 117.543,
-    "lgbm": 113.677,
-    "naive": 100.441,
-    "oracle": 209.792,
-    "ridge": 117.642,
-    "xgb": 116.721
+    "eb": 104.685,
+    "ensemble": 122.892,
+    "ewma": 115.498,
+    "lgbm": 118.29,
+    "naive": 100.798,
+    "oracle": 208.588,
+    "ridge": 119.527,
+    "xgb": 118.776
    },
    "margin": {
-    "eb": 4.216,
-    "ensemble": 21.727,
-    "ewma": 18.572,
-    "lgbm": 13.969,
+    "eb": 4.172,
+    "ensemble": 23.878,
+    "ewma": 16.027,
+    "lgbm": 18.567,
     "naive": 0.0,
-    "oracle": 114.901,
-    "ridge": 18.473,
-    "xgb": 17.333
+    "oracle": 113.218,
+    "ridge": 20.211,
+    "xgb": 18.977
    },
    "win_rate": {
-    "eb": 0.519,
-    "ensemble": 0.756,
-    "ewma": 0.742,
-    "lgbm": 0.644,
+    "eb": 0.525,
+    "ensemble": 0.77,
+    "ewma": 0.705,
+    "lgbm": 0.717,
     "naive": 0.5,
     "oracle": 1.0,
-    "ridge": 0.715,
-    "xgb": 0.684
+    "ridge": 0.732,
+    "xgb": 0.711
    }
   },
   "12": {
    "points": {
-    "eb": 102.711,
-    "ensemble": 117.732,
-    "ewma": 107.971,
-    "lgbm": 109.698,
-    "naive": 95.725,
-    "oracle": 205.635,
-    "ridge": 114.159,
-    "xgb": 112.499
+    "eb": 102.081,
+    "ensemble": 119.492,
+    "ewma": 106.989,
+    "lgbm": 113.512,
+    "naive": 96.163,
+    "oracle": 204.511,
+    "ridge": 114.69,
+    "xgb": 113.563
    },
    "margin": {
-    "eb": 7.589,
-    "ensemble": 23.451,
-    "ewma": 13.243,
-    "lgbm": 14.624,
+    "eb": 6.462,
+    "ensemble": 24.859,
+    "ewma": 11.729,
+    "lgbm": 18.221,
     "naive": 0.0,
-    "oracle": 114.845,
-    "ridge": 19.604,
-    "xgb": 17.626
+    "oracle": 113.141,
+    "ridge": 19.746,
+    "xgb": 18.269
    },
    "win_rate": {
-    "eb": 0.575,
-    "ensemble": 0.78,
-    "ewma": 0.671,
-    "lgbm": 0.672,
+    "eb": 0.565,
+    "ensemble": 0.795,
+    "ewma": 0.656,
+    "lgbm": 0.737,
     "naive": 0.5,
     "oracle": 1.0,
-    "ridge": 0.748,
-    "xgb": 0.719
+    "ridge": 0.753,
+    "xgb": 0.734
    }
   },
   "14": {
    "points": {
-    "eb": 98.615,
-    "ensemble": 112.194,
-    "ewma": 105.373,
-    "lgbm": 107.14,
-    "naive": 91.924,
-    "oracle": 201.364,
-    "ridge": 104.836,
-    "xgb": 105.347
+    "eb": 97.558,
+    "ensemble": 111.962,
+    "ewma": 104.272,
+    "lgbm": 111.197,
+    "naive": 92.3,
+    "oracle": 200.55,
+    "ridge": 106.156,
+    "xgb": 112.386
    },
    "margin": {
-    "eb": 7.248,
-    "ensemble": 21.378,
-    "ewma": 14.284,
-    "lgbm": 15.923,
+    "eb": 5.712,
+    "ensemble": 20.813,
+    "ewma": 12.735,
+    "lgbm": 19.968,
     "naive": 0.0,
-    "oracle": 113.965,
-    "ridge": 13.691,
-    "xgb": 14.065
+    "oracle": 112.651,
+    "ridge": 14.683,
+    "xgb": 21.12
    },
    "win_rate": {
-    "eb": 0.572,
-    "ensemble": 0.768,
-    "ewma": 0.716,
-    "lgbm": 0.684,
+    "eb": 0.551,
+    "ensemble": 0.767,
+    "ewma": 0.692,
+    "lgbm": 0.769,
     "naive": 0.5,
     "oracle": 1.0,
-    "ridge": 0.672,
-    "xgb": 0.658
+    "ridge": 0.687,
+    "xgb": 0.784
    }
   },
   "16": {
    "points": {
-    "eb": 97.037,
-    "ensemble": 106.296,
-    "ewma": 98.431,
-    "lgbm": 105.92,
-    "naive": 87.874,
-    "oracle": 197.306,
-    "ridge": 100.793,
-    "xgb": 106.932
+    "eb": 96.071,
+    "ensemble": 106.456,
+    "ewma": 97.756,
+    "lgbm": 105.225,
+    "naive": 88.211,
+    "oracle": 196.641,
+    "ridge": 102.824,
+    "xgb": 107.431
    },
    "margin": {
-    "eb": 9.658,
-    "ensemble": 19.456,
-    "ewma": 10.827,
-    "lgbm": 18.729,
+    "eb": 8.293,
+    "ensemble": 19.19,
+    "ewma": 9.852,
+    "lgbm": 17.753,
     "naive": 0.0,
-    "oracle": 113.344,
-    "ridge": 13.595,
-    "xgb": 19.988
+    "oracle": 112.144,
+    "ridge": 15.41,
+    "xgb": 20.073
    },
    "win_rate": {
-    "eb": 0.618,
-    "ensemble": 0.758,
-    "ewma": 0.662,
-    "lgbm": 0.751,
+    "eb": 0.599,
+    "ensemble": 0.764,
+    "ewma": 0.644,
+    "lgbm": 0.755,
     "naive": 0.5,
     "oracle": 1.0,
-    "ridge": 0.685,
-    "xgb": 0.757
+    "ridge": 0.704,
+    "xgb": 0.783
    }
   }
  }
